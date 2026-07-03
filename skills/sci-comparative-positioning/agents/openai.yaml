@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Comparative Positioning"
+  short_description: "Audit novelty and prior-work comparisons."
+  default_prompt: "Use $sci-comparative-positioning to check whether this improvement or novelty claim is comparable to prior work."

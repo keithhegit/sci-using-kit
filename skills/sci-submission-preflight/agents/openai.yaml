@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Submission Preflight"
+  short_description: "Check arXiv and journal submission packages."
+  default_prompt: "Use $sci-submission-preflight to check this manuscript package, metadata, and public-release risks."

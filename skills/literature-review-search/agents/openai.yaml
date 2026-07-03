@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review Search"
+  short_description: "Evidence-bound citation search."
+  default_prompt: "Use this skill to search, vet, and organize references for an SCI paper topic in Chinese."

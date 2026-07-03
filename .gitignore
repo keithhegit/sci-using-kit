@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local research workspaces and private material
+doc/
+projects/
+private-docs/
+research-projects/
+paper-drafts/
+local-data/
+local-references/
+sandbox/
+*.pdf
+*.docx
+*.zip
+*.7z
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.db

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Evidence Discussion"
+  short_description: "Convert results into grounded discussion."
+  default_prompt: "Use $sci-evidence-discussion to turn these experiment results into evidence-bounded discussion text."

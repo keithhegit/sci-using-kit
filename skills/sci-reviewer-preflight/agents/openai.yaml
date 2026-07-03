@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Reviewer Preflight"
+  short_description: "Run a reviewer-style manuscript audit."
+  default_prompt: "Use $sci-reviewer-preflight to audit this manuscript before arXiv, advisor review, or SCI submission."

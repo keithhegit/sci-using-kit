@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Issue Intake"
+  short_description: "Turn paper problems into scoped briefs."
+  default_prompt: "Use $sci-issue-intake to convert this reviewer or advisor concern into a bounded revision brief."

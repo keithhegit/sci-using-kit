@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Paper Revision"
+  short_description: "Revise manuscript prose without overclaiming."
+  default_prompt: "Use $sci-paper-revision to rewrite this section while preserving verified evidence and claim boundaries."

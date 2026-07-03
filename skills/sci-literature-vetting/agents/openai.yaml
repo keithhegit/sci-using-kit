@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Literature Vetting"
+  short_description: "Verify citations and related-work claims."
+  default_prompt: "Use $sci-literature-vetting to check whether these references safely support the manuscript claims."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI LaTeX Editing"
+  short_description: "Make safe scoped edits to paper TeX."
+  default_prompt: "Use $sci-latex-editing to modify this LaTeX manuscript safely without breaking refs, figures, or arXiv packaging."
