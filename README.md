@@ -1,5 +1,7 @@
 # sci-using-kit
 
+[English](README.md) | [中文](README.cn.md)
+
 [![Skills](https://img.shields.io/badge/Codex-Skills-blue)](#skills-library)
 [![SCI Writing](https://img.shields.io/badge/SCI-Evidence--Bounded-green)](#methodology-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -125,6 +127,7 @@ skills/sci-using-kit/references/prompt-kernels.cn.md
 ```text
 sci-using-kit/
   README.md
+  README.cn.md
   LICENSE
   .gitignore
   skills/
@@ -175,28 +178,3 @@ Only reusable skill folders and public helper scripts belong here.
 ## License
 
 MIT License. See [LICENSE](LICENSE).
-
----
-
-## 中文说明
-
-`sci-using-kit` 是一套面向 Codex 的 SCI 论文写作 skill family。
-
-它参考了 `superpowers` 的入口/分支组织方式，但核心目标是 SCI 论文写作中的证据约束、文献隔离、claim/evidence 对齐、审稿预检和投稿安全。
-
-它不负责自动生成整篇论文，而是帮助 agent 在写作、修订、引用、实验讨论和投稿前检查时不越过证据边界。
-
-推荐入口：
-
-```text
-Use $sci-using-kit for this SCI manuscript task.
-```
-
-核心原则：
-
-- 文献检索和主写作上下文分离。
-- 所有重要 claim 必须能回到 evidence。
-- 没有验证的引用不能写进正文。
-- 不可比较的 prior work 不能写成直接提升。
-- HIL、simulation、field validation、RF validation 等证据等级必须区分。
-- LaTeX 修改要尽量局部、可编译、可追踪。
