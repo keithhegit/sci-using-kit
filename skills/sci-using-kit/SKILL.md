@@ -46,6 +46,7 @@ Classify the project phase before routing:
 | Literature search, citation repair, related work | `sci-literature-vetting` or `literature-review-search` |
 | Section rewrite, de-AI prose, claim tightening | `sci-paper-revision` |
 | Tables/logs/results need discussion text | `sci-evidence-discussion` |
+| Figure planning, image-generation prompts, graphical abstracts, workflow diagrams, evidence snapshots, captions, or Overleaf figure assets | `sci-figure-generation` |
 | Claims of faster/better/improved/efficient/novel vs prior work | `sci-comparative-positioning` |
 | Final arXiv/SCI readiness review | `sci-reviewer-preflight` |
 | Live `.tex`, figure/table, citation, author, package edits | `sci-latex-editing` |
@@ -55,6 +56,7 @@ Classify the project phase before routing:
 
 - If a sentence includes improvement over prior work, run `sci-comparative-positioning`.
 - If a paragraph uses a result number, trace it to a table, log, script, or confirmed fact.
+- If a figure uses a number, unit, axis, or visual comparison, trace it to evidence and check that the visual encoding is not misleading.
 - If a citation supports a claim, verify the source before using it.
 - If evidence is missing, write a gap note, not a stronger claim.
 - Preserve the prompt kernels: SOP routing must not remove claim/evidence discipline, literature context isolation, reviewer perspective, or section-scoped editing.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI Figure Generation"
+  short_description: "Create evidence-bounded paper figures."
+  default_prompt: "Use $sci-figure-generation to plan, prompt, validate, and package publication-safe figures for this SCI/arXiv manuscript."

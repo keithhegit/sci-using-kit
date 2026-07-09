@@ -6,6 +6,7 @@ sci-using-kit
   ├─ sci-literature-vetting
   ├─ sci-paper-revision
   ├─ sci-evidence-discussion
+  ├─ sci-figure-generation
   ├─ sci-comparative-positioning
   ├─ sci-reviewer-preflight
   ├─ sci-latex-editing
@@ -20,7 +21,8 @@ Recommended flow for common work:
 4. Gather evidence without polluting the main writing context.
 5. Choose the smallest branch-specific action.
 6. Apply or draft the revision.
-7. Run comparison and reviewer gates if claims changed.
-8. Update revision logs and report residual risks.
+7. Use `sci-figure-generation` when the task includes figures, graphical abstracts, result snapshots, image-generation prompts, or Overleaf figure assets.
+8. Run comparison and reviewer gates if claims changed.
+9. Update revision logs and report residual risks.
 
 The family is inspired by `using-superpowers`: entry skill first, branch skill second, evidence before completion.

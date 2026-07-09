@@ -8,7 +8,7 @@
 
 An evidence-bounded SCI manuscript workflow skill family for Codex.
 
-`sci-using-kit` gives research-writing agents a superpowers-style entry point and a set of branch skills for literature vetting, paper revision, evidence-to-discussion writing, comparative positioning, reviewer preflight, LaTeX editing, and submission packaging.
+`sci-using-kit` gives research-writing agents a superpowers-style entry point and a set of branch skills for literature vetting, paper revision, evidence-to-discussion writing, figure generation, comparative positioning, reviewer preflight, LaTeX editing, and submission packaging.
 
 The goal is not to auto-generate a paper. The goal is to keep claims, citations, experiments, and manuscript prose aligned.
 
@@ -20,6 +20,7 @@ Scientific writing agents often fail in predictable ways:
 - They turn weak evidence into strong claims.
 - They compare against prior work with incompatible tasks, hardware, datasets, or metrics.
 - They polish prose by deleting necessary caveats.
+- They create attractive but unsupported figures with wrong language, invented labels, misleading axes, or private infrastructure details.
 - They publish source packages with private paths or local-only assumptions.
 
 This kit gives agents a structured path:
@@ -97,6 +98,7 @@ Project phases:
 | `literature-review-search` | Searching and organizing references into citation-safe literature tables. |
 | `sci-paper-revision` | Rewriting or polishing manuscript prose without strengthening claims. |
 | `sci-evidence-discussion` | Turning tables, logs, figures, HIL/simulation outputs, or measurements into results/discussion text. |
+| `sci-figure-generation` | Planning, prompting, generating, validating, captioning, and packaging evidence-bounded SCI/arXiv figures. |
 | `sci-comparative-positioning` | Claiming novelty, speedup, efficiency, improvement, or value over prior work. |
 | `sci-reviewer-preflight` | Auditing a manuscript before arXiv, advisor review, or SCI submission. |
 | `sci-latex-editing` | Editing live LaTeX sources, Overleaf exports, figures, citations, labels, or appendix files. |
@@ -112,6 +114,7 @@ It preserves these prompt kernels:
 - **Literature isolation:** literature-heavy work should produce compressed matrices, not pollute the main writing context.
 - **Claim/evidence discipline:** do not fill evidence gaps with confident prose.
 - **Evidence-to-discussion separation:** distinguish observation, interpretation, scope, limitation, and next evidence.
+- **Figure-as-claim discipline:** treat labels, axes, units, visual comparisons, and captions as claim surfaces that need evidence and privacy checks.
 - **Comparative legitimacy:** no "better/faster/improved" claim unless task, data, hardware, metric, and evidence level are comparable.
 - **Reviewer perspective:** find the objection before the reviewer does.
 - **LaTeX safety:** make section-scoped edits and avoid changing structure and scientific content in the same pass.
@@ -137,6 +140,7 @@ sci-using-kit/
     literature-review-search/
     sci-paper-revision/
     sci-evidence-discussion/
+    sci-figure-generation/
     sci-comparative-positioning/
     sci-reviewer-preflight/
     sci-latex-editing/
@@ -148,6 +152,18 @@ sci-using-kit/
   .github/workflows/
     validate.yml
 ```
+
+## Version Notes
+
+### v0.2.0 - SCI figure generation branch
+
+- Added `sci-figure-generation` for evidence-bounded graphical abstracts, system/workflow diagrams, result snapshots, image-generation prompts, captions, and Overleaf figure assets.
+- Added Figure-as-Claim discipline: figure labels, axes, units, visual comparisons, and captions must be checked against evidence.
+- Added safeguards for English-only arXiv figures, mixed-unit visualizations, image-generation hallucinations, and private infrastructure leakage.
+
+### v0.1.0 - Initial SCI skill family
+
+- Introduced the entry skill and core branch skills for literature vetting, manuscript revision, evidence-to-discussion writing, comparative positioning, reviewer preflight, LaTeX editing, and submission packaging.
 
 ## Validation
 

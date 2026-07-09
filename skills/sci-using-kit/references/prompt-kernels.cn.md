@@ -134,7 +134,24 @@
 
 - `sci-comparative-positioning`
 
-## 9. NotebookLM / Zotero / Deep Research 证据层内核
+## 9. Figure-as-Claim 内核
+
+> 论文图不是装饰，而是 claim surface。图中的数字、单位、坐标轴、箭头、颜色强调、图例和 caption 都会被审稿人当成论证的一部分。生成图先做构图探索，最终入稿前必须过 evidence、language、privacy、scale 和 overclaim 检查。
+
+保留原因：
+
+- 图像模型容易生成漂亮但不完全可信的文字、类别、硬件符号和比例关系。
+- 不同单位如 ms 和 s 不能画成同一坐标轴或同一比例条。
+- arXiv 英文稿不能出现中文标签。
+- limitation 不应被做成主视觉软肋清单，除非用于内部 reviewer preflight。
+
+对应分支：
+
+- `sci-figure-generation`
+- `sci-latex-editing`
+- `sci-submission-preflight`
+
+## 10. NotebookLM / Zotero / Deep Research 证据层内核
 
 > 外部证据工具是资料助手，不是最终事实源。NotebookLM 适合深阅读和资料回忆；Zotero 适合参考文献管理；Deep Research / Elicit 适合发现线索。最终进入论文的引用仍需人工或本地核验。
 
@@ -150,7 +167,7 @@
 - `sci-literature-vetting`
 - `literature-review-search`
 
-## 10. 重执行分支内核
+## 11. 重执行分支内核
 
 > NanoResearch / AutoResearch / FARS 的价值在于实验循环和执行编排，但它们不应默认进入 live 论文目录。重执行分支必须 sandbox、可审计、可回滚。
 
@@ -160,7 +177,7 @@
 - 不默认无人值守修改 live paper
 - 真实实验结果进入论文前必须过 metric provenance
 
-## 11. LaTeX 安全内核
+## 12. LaTeX 安全内核
 
 > SCI 论文源文件是脆弱系统。修改 LaTeX 时优先做 section-scoped patch，不同时改结构和科学内容，不全文件格式化，不破坏 label/ref/citation/figure path。
 
@@ -169,6 +186,6 @@
 - `sci-latex-editing`
 - `sci-submission-preflight`
 
-## 12. 最重要的一句话
+## 13. 最重要的一句话
 
 > SOP 是骨架，prompt kernel 是灵魂。SCI Using Kit 的目标不是让 agent 机械走流程，而是让 agent 在每一步都保持科研证据纪律、文献隔离意识和审稿人视角。
